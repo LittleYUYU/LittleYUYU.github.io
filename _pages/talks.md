@@ -8,6 +8,9 @@ nav_order: 3
 ---
 
 <ul>
+    <li>Decoding Agent Intelligence: The Path from Behavioral Failures to Model Internals, Scale AI. 2026.</li>
+    <li>From Science to Application of Language Models. Annual Summit of VASEM (Virginia Academy of Science, Engineering, and Medicine). 2025</li>
+    <li>Mechanistically Interpreting Language Models: From Syntactic Code Completion to Arithmetic Reasoning. DaSCI Seminar, University of Granada. 2025</li>
     <li>Interpretability Fills the Gap of Data Benchmarks. <a href="https://bi4llmc25.github.io/">the BI4LLMC workshop at FSE 2025</a></li>
     <li>Language Model for Reasoning: The How and Why. Georgetown University. 2025 (<a href="https://gmuedu-my.sharepoint.com/:b:/g/personal/ziyuyao_gmu_edu/EQIK7BqIyjlFoKqUqMTphcQBPzF06NirpNsQCQ7OXIM4HQ?e=RMdg7N">Slides</a>) </li>
     <li>Mechanistic Understanding of LLMs in Reasoning and Code Generation. <a href="https://talks.cam.ac.uk/show/archive/60438">University of Cambridge, Language Technology Lab Seminars</a>. 2024.</li>
